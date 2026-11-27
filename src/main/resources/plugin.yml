@@ -1,0 +1,17 @@
+name: anti-cheat
+version: 1.0.0
+main: sasuri.anticheat.AntiCheat
+api-version: "1.21"
+author: sasuri
+
+commands:
+  anticheat:
+    aliases: [ac]
+
+permissions:
+  anticheat.alerts:
+    default: op
+  anticheat.bypass:
+    default: op
+  anticheat.admin:
+    default: op

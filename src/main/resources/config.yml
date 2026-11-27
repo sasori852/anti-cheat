@@ -1,0 +1,29 @@
+prefix: "&8[&cAC&8] &r"
+alert-message: "&e%player% &7failed &c%check% &8(&fVL: %vl%&8) &7[%info%]"
+kick-command: "kick %player% &cUnfair Advantage (%check%)"
+
+checks:
+  reach:
+    enabled: true
+    max-distance: 3.45
+    max-vl: 8
+    cancel: true
+  autoclicker:
+    enabled: true
+    max-cps: 18
+    max-vl: 6
+    cancel: true
+  speed:
+    enabled: true
+    max-horizontal: 0.78
+    max-vl: 10
+    cancel: true
+  fly:
+    enabled: true
+    max-air-ticks: 14
+    max-vl: 8
+    cancel: true
+  nofall:
+    enabled: true
+    min-fall-distance: 4.5
+    max-vl: 5
